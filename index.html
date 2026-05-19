@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Watch Together — Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Watch Together Demo</h1>
+      <div id="room-controls">
+        <input id="room-id" placeholder="room-id (anything)" />
+        <button id="join-btn">Create / Join Room</button>
+        <button id="share-url-btn">Host Sync</button>
+      </div>
+    </header>
+
+    <section id="local-area">
+      <div class="video-wrapper">
+        <video id="localVideo" autoplay muted playsinline></video>
+        <div class="controls">
+          <button id="toggle-camera">Toggle Camera</button>
+          <button id="toggle-mic">Toggle Mic</button>
+          <button id="share-screen">Share Screen</button>
+        </div>
+      </div>
+
+      <div class="video-wrapper">
+        <video id="sharedVideo" controls crossorigin="anonymous" width="480"></video>
+        <div class="sync-controls">
+          <input id="video-url" placeholder="Enter video URL (mp4, https)" />
+          <button id="load-url">Load URL</button>
+          <button id="play-url">Play</button>
+          <button id="pause-url">Pause</button>
+          <button id="seek-url">Seek to 30s</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="remotes">
+      <h2>Remote Participants</h2>
+      <div id="peers"></div>
+    </section>
+
+    <aside id="chat">
+      <h2>Chat</h2>
+      <div id="messages"></div>
+      <input id="name" placeholder="name (optional)" />
+      <input id="chat-input" placeholder="type a message" />
+      <button id="send-chat">Send</button>
+    </aside>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/client.js"></script>
+</body>
+</html>

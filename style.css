@@ -1,0 +1,14 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f4f4f8; color:#222; }
+main { display: grid; grid-template-columns: 1fr 320px; gap: 12px; padding: 12px; }
+header { grid-column: 1 / -1; display:flex; align-items:center; justify-content:space-between; }
+#local-area { display:flex; gap:12px; }
+.video-wrapper { background: white; padding:8px; border-radius:8px; box-shadow:0 1px 3px rgba(0,0,0,0.1); }
+video { background: black; display:block; max-width:100%; border-radius:6px; }
+.controls, .sync-controls { margin-top:8px; display:flex; gap:6px; flex-wrap:wrap; }
+#remotes { background: white; padding:8px; border-radius:8px; min-height:200px; }
+.peer { display:inline-block; margin:6px; text-align:center; }
+#chat { background: white; padding:8px; border-radius:8px; height:600px; overflow:auto; }
+#messages { height:480px; overflow:auto; border:1px solid #eee; padding:6px; background:#fafafa; }
+.message { padding:4px 0; border-bottom:1px dashed #eee; }
+#room-controls input { padding:6px; margin-right:6px; }
+button { padding:6px 8px; }
